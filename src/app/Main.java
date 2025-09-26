@@ -15,7 +15,8 @@ public class Main {
                 new Student("Prince", "DEPSTAR", Set.of("AWS"), Domain.Cloud),
                 new Student("Kavy", "DEPSTAR", Set.of("C"), Domain.Operating_System),
                 new Student("Raxeet", "CSPIT", Set.of("AWS"), Domain.Cloud),
-                new Student("Krish", "DEPSTAR", Set.of("Python"), Domain.aiml)
+                new Student("Krish", "DEPSTAR", Set.of("Python"), Domain.aiml),
+                new Student("Deep", "DEPSTAR", Set.of("C"), Domain.Operating_System)
         );
 
         Map<String, Map<Domain, List<String>>> groupedData =
